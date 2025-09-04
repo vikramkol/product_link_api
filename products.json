@@ -1,0 +1,116 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Wireless Bluetooth Headphones",
+      "price": 29.99,
+      "originalPrice": 49.99,
+      "description": "High-quality wireless headphones with active noise cancellation and 30-hour battery life",
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=300&fit=crop",
+      "rating": {
+        "rate": 4.5,
+        "count": 120
+      },
+      "store": "Flipkart"
+    },
+    {
+      "id": 2,
+      "title": "Smart Fitness Watch",
+      "price": 199.99,
+      "originalPrice": 299.99,
+      "description": "Advanced smartwatch with health monitoring, GPS tracking, and 7-day battery life",
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop",
+      "rating": {
+        "rate": 4.2,
+        "count": 89
+      },
+      "store": "Amazon"
+    },
+    {
+      "id": 3,
+      "title": "Portable Bluetooth Speaker",
+      "price": 39.99,
+      "originalPrice": 59.99,
+      "description": "Waterproof portable speaker with 360-degree sound and 24-hour playtime",
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=300&h=300&fit=crop",
+      "rating": {
+        "rate": 4.7,
+        "count": 156
+      },
+      "store": "Flipkart"
+    },
+    {
+      "id": 4,
+      "title": "Premium Phone Case",
+      "price": 12.99,
+      "originalPrice": 19.99,
+      "description": "Military-grade protection with wireless charging compatibility",
+      "category": "accessories",
+      "image": "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=300&h=300&fit=crop",
+      "rating": {
+        "rate": 4.3,
+        "count": 67
+      },
+      "store": "Amazon"
+    },
+    {
+      "id": 5,
+      "title": "Gaming Mouse",
+      "price": 45.99,
+      "originalPrice": 69.99,
+      "description": "High-precision gaming mouse with customizable RGB lighting and programmable buttons",
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=300&h=300&fit=crop",
+      "rating": {
+        "rate": 4.6,
+        "count": 203
+      },
+      "store": "Flipkart"
+    },
+    {
+      "id": 6,
+      "title": "Mechanical Keyboard",
+      "price": 89.99,
+      "originalPrice": 129.99,
+      "description": "Premium mechanical keyboard with blue switches and customizable backlighting",
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=300&h=300&fit=crop",
+      "rating": {
+        "rate": 4.8,
+        "count": 145
+      },
+      "store": "Amazon"
+    },
+    {
+      "id": 7,
+      "title": "Wireless Charger",
+      "price": 24.99,
+      "originalPrice": 39.99,
+      "description": "Fast wireless charging pad compatible with all Qi-enabled devices",
+      "category": "accessories",
+      "image": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=300&h=300&fit=crop",
+      "rating": {
+        "rate": 4.1,
+        "count": 78
+      },
+      "store": "Flipkart"
+    },
+    {
+      "id": 8,
+      "title": "USB-C Hub",
+      "price": 34.99,
+      "originalPrice": 54.99,
+      "description": "7-in-1 USB-C hub with 4K HDMI, USB 3.0 ports, and SD card reader",
+      "category": "accessories",
+      "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=300&h=300&fit=crop",
+      "rating": {
+        "rate": 4.4,
+        "count": 92
+      },
+      "store": "Amazon"
+    }
+  ]
+}
