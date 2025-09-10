@@ -1,116 +1,114 @@
 {
   "products": [
     {
-      "id": 1,
-      "title": "Wireless Bluetooth Headphones",
-      "price": 29.99,
-      "originalPrice": 49.99,
-      "description": "High-quality wireless headphones with active noise cancellation and 30-hour battery life",
-      "category": "electronics",
-      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=300&fit=crop",
-      "rating": {
-        "rate": 4.5,
-        "count": 120
-      },
-      "store": "Flipkart"
-    },
-    {
-      "id": 2,
-      "title": "Smart Fitness Watch",
-      "price": 199.99,
-      "originalPrice": 299.99,
-      "description": "Advanced smartwatch with health monitoring, GPS tracking, and 7-day battery life",
-      "category": "electronics",
-      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop",
-      "rating": {
-        "rate": 4.2,
-        "count": 89
-      },
-      "store": "Amazon"
-    },
-    {
-      "id": 3,
-      "title": "Portable Bluetooth Speaker",
-      "price": 39.99,
-      "originalPrice": 59.99,
-      "description": "Waterproof portable speaker with 360-degree sound and 24-hour playtime",
-      "category": "electronics",
-      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=300&h=300&fit=crop",
-      "rating": {
-        "rate": 4.7,
-        "count": 156
-      },
-      "store": "Flipkart"
-    },
-    {
-      "id": 4,
-      "title": "Premium Phone Case",
-      "price": 12.99,
-      "originalPrice": 19.99,
-      "description": "Military-grade protection with wireless charging compatibility",
-      "category": "accessories",
-      "image": "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=300&h=300&fit=crop",
-      "rating": {
-        "rate": 4.3,
-        "count": 67
-      },
-      "store": "Amazon"
-    },
-    {
-      "id": 5,
-      "title": "Gaming Mouse",
-      "price": 45.99,
-      "originalPrice": 69.99,
-      "description": "High-precision gaming mouse with customizable RGB lighting and programmable buttons",
-      "category": "electronics",
-      "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=300&h=300&fit=crop",
-      "rating": {
-        "rate": 4.6,
-        "count": 203
-      },
-      "store": "Flipkart"
-    },
-    {
-      "id": 6,
-      "title": "Mechanical Keyboard",
-      "price": 89.99,
-      "originalPrice": 129.99,
-      "description": "Premium mechanical keyboard with blue switches and customizable backlighting",
-      "category": "electronics",
-      "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=300&h=300&fit=crop",
-      "rating": {
-        "rate": 4.8,
-        "count": 145
-      },
-      "store": "Amazon"
-    },
-    {
-      "id": 7,
-      "title": "Wireless Charger",
-      "price": 24.99,
-      "originalPrice": 39.99,
-      "description": "Fast wireless charging pad compatible with all Qi-enabled devices",
-      "category": "accessories",
-      "image": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=300&h=300&fit=crop",
-      "rating": {
-        "rate": 4.1,
-        "count": 78
-      },
-      "store": "Flipkart"
-    },
-    {
-      "id": 8,
-      "title": "USB-C Hub",
-      "price": 34.99,
-      "originalPrice": 54.99,
-      "description": "7-in-1 USB-C hub with 4K HDMI, USB 3.0 ports, and SD card reader",
-      "category": "accessories",
-      "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=300&h=300&fit=crop",
-      "rating": {
-        "rate": 4.4,
-        "count": 92
-      },
-      "store": "Amazon"
-    }
+    "id": 1,
+    "title": "Men Straight Fit Mid Rise Grey Jeans",
+    "price": 408,
+    "originalPrice": 2,599,
+    "description": "",
+    "category": "Fashion",
+    "image": "https://rukminim2.flixcart.com/image/1081/1081/xif0q/jean/l/s/1/34-grey-jeans-men-wanted-original-imahf22vgdg8ghpq.jpeg?q=70&crop=false",
+    "store": "Flipkart",
+    "link": "https://www.flipkart.com/wanted-straight-fit-men-grey-jeans/p/itm772ab443d0e45?pid=JEAH9NHSHEUYADHB&lid=LSTJEAH9NHSHEUYADHB9A9MHF&marketplace=FLIPKART&fm=productRecommendation%2FcrossSelling&iid=R%3Ac%3Bp%3ASHTH3PZ24WUAYEVQ%3Bl%3ALSTSHTH3PZ24WUAYEVQ1UGMNI%3Bpt%3App%3Buid%3A2975b1df-8e1d-11f0-9f72-0b5e735c7c21%3B.TSHHYSNDEGF4HY8Y&ppt=pp&ppn=pp&ssid=yoossbuje80000001757491603564&otracker=pp_reco_Bought%2BTogether_21_41.productCard.PMU_TAB_Wanted%2BStraight%2BFit%2BMen%2BGrey%2BJeans_TSHHYSNDEGF4HY8Y_productRecommendation%2FcrossSelling_3&otracker1=pp_reco_PINNED_productRecommendation%2FcrossSelling_Bought%2BTogether_GRID_productCard_cc_21_NA_view-all&cid=TSHHYSNDEGF4HY8Y"
+  },
+     {
+    "id": 2,
+    "title": "Men Loose Fit Mid Rise Light Blue Jeans",
+    "price": 415,
+    "originalPrice": 2,599,
+    "description": "",
+    "category": "Fashion",
+    "image": "https://rukminim2.flixcart.com/image/874/874/xif0q/jean/y/b/f/36-mxn-baggy-103-meixn-original-imahepdffqwhxxzb.jpeg?q=70&crop=false",
+    "store": "Flipkart",
+    "link": "https://www.flipkart.com/meixn-loose-fit-men-light-blue-jeans/p/itm11055a473c723?pid=JEAH4NED4TAHNNZU&lid=LSTJEAH4NED4TAHNNZUOTWHUR&marketplace=FLIPKART&fm=productRecommendation%2Fsimilar&iid=R%3As%3Bp%3AJEAH9NHSHEUYADHB%3Bl%3ALSTJEAH9NHSHEUYADHBB0MJLS%3Bpt%3App%3Buid%3A7910d7df-8e20-11f0-b947-dfe5b477a72d%3B.JEAH4NED4TAHNNZU&ppt=pp&ppn=pp&ssid=yoossbuje80000001757491603564&otracker=pp_reco_Similar%2BProducts_1_34.productCard.PMU_HORIZONTAL_MEIXN%2BLoose%2BFit%2BMen%2BLight%2BBlue%2BJeans_JEAH4NED4TAHNNZU_productRecommendation%2Fsimilar_0&otracker1=pp_reco_PINNED_productRecommendation%2Fsimilar_Similar%2BProducts_GRID_productCard_cc_1_NA_view-all&cid=JEAH4NED4TAHNNZU"
+  },
+      {
+    "id": 3,
+    "title": "Men Loose Fit Mid Rise Black Jeans",
+    "price": 383,
+    "originalPrice": 1,999,
+    "description": "",
+    "category": "Fashion",
+    "image": "https://rukminim2.flixcart.com/image/1112/1112/xif0q/jean/j/w/w/34-denimj-lb-baggy48-denim-fit-original-imahf55zgnx8r7wb.jpeg?q=70&crop=false",
+    "store": "Flipkart",
+    "link": "https://www.flipkart.com/denim-fit-loose-men-black-jeans/p/itm9e0d990af9d7c?pid=JEAH7EZBDGEDJTWH&lid=LSTJEAH7EZBDGEDJTWHDKP8JL&marketplace=FLIPKART&fm=productRecommendation%2Fsimilar&iid=R%3As%3Bp%3AJEAH4NED4TAHNNZU%3Bl%3ALSTJEAH4NED4TAHNNZUOTWHUR%3Bpt%3App%3Buid%3A7285d0ee-8e22-11f0-bcc8-1509116a5be4%3B.JEAH7EZBDGEDJTWH&ppt=pp&ppn=pp&ssid=yoossbuje80000001757491603564&otracker=pp_reco_Similar%2BProducts_7_34.productCard.PMU_HORIZONTAL_DENIM%2BFIT%2BLoose%2BFit%2BMen%2BBlack%2BJeans_JEAH7EZBDGEDJTWH_productRecommendation%2Fsimilar_6&otracker1=pp_reco_PINNED_productRecommendation%2Fsimilar_Similar%2BProducts_GRID_productCard_cc_7_NA_view-all&cid=JEAH7EZBDGEDJTWH"
+  },
+      {
+    "id": 4,
+    "title": "Men Regular Fit Solid Button Down Collar Casual Shirt",
+    "price": 353,
+    "originalPrice": 1,299,
+    "description": "",
+    "category": "Fashion",
+    "image": "https://rukminim2.flixcart.com/image/400/400/xif0q/shirt/f/r/t/s-fk-may-linen-full-shirt-vraj-shopee-original-imahcyue8grffgpa.jpeg?q=70",
+    "store": "Flipkart",
+    "link": "https://www.flipkart.com/javier-men-solid-casual-brown-shirt/p/itmd046d03c00276?pid=SHTH8BF2UYJQQQJF&lid=LSTSHTH8BF2UYJQQQJFIPHRC2&marketplace=FLIPKART&fm=productRecommendation%2Fsimilar&iid=R%3As%3Bp%3ASHTH4VCY5QUSM92Q%3Bl%3ALSTSHTH4VCY5QUSM92QOOPKMX%3Bpt%3App%3Buid%3Ab29cc2b8-8e24-11f0-a40e-67b95ab821a4%3B.SHTH8BF2UYJQQQJF&ppt=pp&ppn=pp&ssid=yoossbuje80000001757491603564&otracker=pp_reco_Similar%2BProducts_9_javier%2BMen%2BSolid%2BCasual%2BBrown%2BShirt_SHTH8BF2UYJQQQJF_productRecommendation%2Fsimilar_8&otracker1=pp_reco_NA_productRecommendation%2Fsimilar_Similar%2BProducts_DESKTOP_HORIZONTAL_productCard_cc_9_NA_view-all&cid=SHTH8BF2UYJQQQJF"
+  },
+      {
+    "id": 5,
+    "title": "Men Slim Fit Striped Spread Collar Casual Shirt",
+    "price": 398,
+    "originalPrice":999 ,
+    "description": "",
+    "category": "Fashion",
+    "image": "https://rukminim2.flixcart.com/image/2000/2000/xif0q/shirt/d/9/u/s-ot2-dhaari-skyblue-otus-original-imahe6kyaz8hparh.jpeg?q=70&crop=false",
+    "store": "Flipkart",
+    "link": "https://www.flipkart.com/otus-men-striped-casual-blue-shirt/p/itm38b155b896ad7?pid=SHTHC5GUAPXCFY33&lid=LSTSHTHC5GUAPXCFY33CXCGRO&marketplace=FLIPKART&fm=productRecommendation%2Fsimilar&iid=R%3As%3Bp%3ASHTH8WK34FZZEVFX%3Bl%3ALSTSHTH8WK34FZZEVFXHE1FD8%3Bpt%3App%3Buid%3A74db0484-8e25-11f0-a422-f10b61be45f5%3B.SHTHC5GUAPXCFY33&ppt=pp&ppn=pp&ssid=yoossbuje80000001757491603564&otracker=pp_reco_Similar%2BProducts_1_34.productCard.PMU_HORIZONTAL_OTUS%2BMen%2BStriped%2BCasual%2BBlue%2BShirt_SHTHC5GUAPXCFY33_productRecommendation%2Fsimilar_0&otracker1=pp_reco_PINNED_productRecommendation%2Fsimilar_Similar%2BProducts_GRID_productCard_cc_1_NA_view-all&cid=SHTHC5GUAPXCFY33"
+  },
+      {
+    "id": 6,
+    "title": "realme Buds T200x with 25dB ANC,12.4mm Dynamic Bass Drivers,48Hrs Playback, BT5.4, IP55 Bluetooth",
+    "price": 1,299 ,
+    "originalPrice":2,499 ,
+    "description": "",
+    "category": "Electronics",
+    "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/headphone/s/a/i/-original-imahcyy3c5dyfgjt.jpeg?q=70",
+    "store": "Flipkart",
+    "link": "https://www.flipkart.com/realme-buds-t200x-25db-anc-12-4mm-dynamic-bass-drivers-48hrs-playback-bt5-4-ip55-bluetooth/p/itm95531da7725cd?pid=ACCHCEHF8FUDVWYS&lid=LSTACCHCEHF8FUDVWYSRP5ZZX&marketplace=FLIPKART&q=earbuds&store=0pm%2Ffcn%2F821%2Fa7x%2F2si&srno=s_1_3&otracker=AS_QueryStore_OrganicAutoSuggest_1_1_na_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_1_1_na_na_na&fm=search-autosuggest&iid=d680a01e-4ad0-45b6-9201-b2941166132a.ACCHCEHF8FUDVWYS.SEARCH&ppt=sp&ppn=sp&ssid=9jnix0s66o0000001757495491726&qH=2951f68ff1fee1e0"
+  },
+      {
+    "id": 7,
+    "title": "VEGA SmartOne Series S2, VHTH-31 Fully Waterproof Trimmer 160 min Runtime 40 Length",
+    "price": 913,
+    "originalPrice":1,599 ,
+    "description": "",
+    "category": "Electronics",
+    "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/trimmer/z/e/u/0-5-20-mm-smartone-series-s2-vhth-31-titanium-coated-corded-original-imahfczdajdxfug4.jpeg?q=70",
+    "store": "Flipkart",
+    "link": "https://www.flipkart.com/vega-smartone-series-s2-vhth-31-fully-waterproof-trimmer-160-min-runtime-40-length-settings/p/itma9826a5da4920?pid=TMRGGVXA4SRTQGHZ&lid=LSTTMRGGVXA4SRTQGHZPLAAEN&marketplace=FLIPKART&q=trimmer+men&store=zlw%2F79s%2Fby3&srno=s_1_5&otracker=AS_QueryStore_OrganicAutoSuggest_1_6_na_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_1_6_na_na_na&fm=search-autosuggest&iid=8e5fbb10-3590-41bb-ba31-e7a48f0db398.TMRGGVXA4SRTQGHZ.SEARCH&ppt=sp&ppn=sp&ssid=svuq5gl9kg0000001757495669025&qH=57ceac8acdde1fd8"
+  },
+      {
+    "id": 8,
+    "title": "Mindset Deep Work (Set Of Two)  (Paperback, Carol Dweck & Cal Newport)",
+    "price": 125 ,
+    "originalPrice": 687 ,
+    "description": "",
+    "category": "Books",
+    "image": "https://rukminim2.flixcart.com/image/612/612/kynb6vk0/regionalbooks/i/u/j/mindset-deep-work-set-of-two-original-imagatbmangddjzm.jpeg?q=70",
+    "store": "Flipkart",
+    "link": "https://www.flipkart.com/mindset-deep-work-set-two/p/itm717078c3129a0?pid=RBKGATBMT5JF3MC5&lid=LSTRBKGATBMT5JF3MC5REE5FC&marketplace=FLIPKART&q=books&store=bks&srno=s_1_3&otracker=search&otracker1=search&fm=organic&iid=19761be9-d9a6-4298-9d7d-398f0241f6c7.RBKGATBMT5JF3MC5.SEARCH&ppt=hp&ppn=homepage&ssid=ycsy8xtftc0000001757495896400&qH=7d8949bcbf85067f"
+  },
+      {
+    "id": 9,
+    "title": "Psychology Of Money & Rich Dad English Combo  (Paperback, Morgan Housel)",
+    "price": 177,
+    "originalPrice":999 ,
+    "description": "",
+    "category": "Book",
+    "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/regionalbooks/6/x/w/psychology-of-money-rich-dad-english-combo-original-imahfzf73vfc7wfu.jpeg?q=70",
+    "store": "Flipkart",
+    "link": "https://www.flipkart.com/psychology-money-rich-dad-english-combo/p/itm000d76ab00c2a?pid=RBKHB5Z7K64WHNEH&lid=LSTRBKHB5Z7K64WHNEHOE81L1&marketplace=FLIPKART&q=books&store=bks&srno=s_1_25&otracker=search&otracker1=search&fm=organic&iid=19761be9-d9a6-4298-9d7d-398f0241f6c7.RBKHB5Z7K64WHNEH.SEARCH&ppt=hp&ppn=homepage&ssid=ycsy8xtftc0000001757495896400&qH=7d8949bcbf85067f"
+  },
+      {
+    "id": 10,
+    "title": "SR IMPEX (( SPORTS )) Stainless Steel Sports Water Bottles ",
+    "price":151 ,
+    "originalPrice": 599,
+    "description": "",
+    "category": "Accessories",
+    "image": "https://images.meesho.com/images/products/163630970/xbphv_512.avif?width=360",
+    "store": "Meesho",
+    "link": "https://www.meesho.com/sr-impex-sports-stainless-steel-sports-water-bottles-steel-bottel-sports-bottle-school-bottle-office-bottle-college-bottle-single-wall-bpa-free-leak-proof-cap-and-steel-bottle-silver-steel-fridge-bottle-water-bottle-900ml1-litreapprox-pack-of-1/p/2pf6gq"
+  },
   ]
 }
